@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURUM NEWS | Portal Internacional — Jashiel Jiménez</title>
+  <meta name="description" content="Portal editorial internacional AURUM NEWS desarrollado por Jashiel Jiménez. Noticias globales en tiempo real." />
+  <meta name="author" content="Jashiel Jiménez" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="top-utility">
+    <div class="container utility-inner">
+      <span id="live-date" class="utility-date">Cargando edición...</span>
+      <div class="utility-controls">
+        <span class="edition-badge">EDICIÓN GLOBAL • JASHIEL JIMÉNEZ</span>
+        <div class="lang-switcher" role="group" aria-label="Idioma">
+          <button class="lang-btn active" data-lang="es">ES</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="fr">FR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="masthead">
+    <div class="container masthead-inner">
+      <a href="/" class="brand" aria-label="AURUM NEWS Inicio">
+        <img src="/assets/logo.svg" alt="AURUM NEWS — Jashiel Jiménez" class="brand-logo" />
+      </a>
+      <form id="search-form" class="search-bar" role="search">
+        <input type="search" id="search-input" placeholder="Buscar noticias, países o temas..." aria-label="Buscar noticias" />
+        <button type="submit" id="search-btn">Buscar</button>
+      </form>
+    </div>
+  </div>
+
+  <nav class="category-nav" aria-label="Categorías">
+    <div class="container">
+      <ul id="category-list" class="category-list">
+        <li><button class="cat-btn active" data-category="top">Portada</button></li>
+        <li><button class="cat-btn" data-category="world">Mundo</button></li>
+        <li><button class="cat-btn" data-category="business">Economía</button></li>
+        <li><button class="cat-btn" data-category="technology">Tecnología</button></li>
+        <li><button class="cat-btn" data-category="science">Ciencia</button></li>
+        <li><button class="cat-btn" data-category="health">Salud</button></li>
+        <li><button class="cat-btn" data-category="sports">Deportes</button></li>
+        <li><button class="cat-btn" data-category="entertainment">Cultura</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <div id="status-banner" class="status-banner hidden" role="status"></div>
+    <section id="hero-section" class="hero-section"></section>
+    <section class="feed-header">
+      <h2 id="section-title" class="section-title">Últimas Noticias</h2>
+      <span id="news-counter" class="news-counter"></span>
+    </section>
+    <section id="news-grid" class="news-grid" aria-live="polite"></section>
+  </main>
+
+  <div id="article-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <span id="modal-category" class="badge-gold">NOTICIA</span>
+        <div class="modal-actions">
+          <button id="tts-btn" class="action-btn" title="Escuchar noticia">🔊 Escuchar</button>
+          <button id="webview-btn" class="action-btn" title="Ver en portal original">🌐 Fuente</button>
+          <button id="close-modal-btn" class="close-btn" aria-label="Cerrar">&times;</button>
+        </div>
+      </div>
+      <div id="modal-reader-view" class="modal-body">
+        <h2 id="modal-title" class="modal-title"></h2>
+        <div id="modal-meta" class="modal-meta"></div>
+        <img id="modal-image" class="modal-image" src="/assets/fallback-news.svg" alt="" />
+        <div id="modal-text" class="modal-text"></div>
+      </div>
+      <div id="modal-webview-container" class="modal-webview hidden">
+        <iframe id="modal-iframe" title="Fuente original" sandbox="allow-same-origin allow-scripts allow-popups"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-monogram">JJ<span>.</span></div>
+        <div>
+          <h3>AURUM NEWS</h3>
+          <p>Portal internacional de noticias curadas en tiempo real.</p>
+        </div>
+      </div>
+      <div class="footer-credits">
+        <p><strong>Desarrollado por Jashiel Jiménez</strong></p>
+        <p>Ingeniería Web &amp; Arquitectura Editorial • <a href="https://github.com/jashijimenez62-png/portal-noticias-gold" target="_blank" rel="noopener noreferrer">GitHub (@jashijimenez62-png)</a></p>
+        <p class="copyright">&copy; 2026 Jashiel Jiménez. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/mockData.js"></script>
+  <script src="/js/cacheManager.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

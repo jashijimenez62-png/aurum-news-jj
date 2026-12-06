@@ -1,0 +1,17 @@
+{
+  "name": "aurum-news-jashiel-jimenez",
+  "version": "1.0.0",
+  "description": "Portal editorial internacional AURUM NEWS desarrollado por Jashiel Jiménez",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["noticias", "newsdata", "aurum-news", "jashiel-jimenez"],
+  "author": "Jashiel Jiménez",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
